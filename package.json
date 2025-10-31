@@ -1,22 +1,22 @@
 {
-  "name": "bot",
-  "version": "1.0.0",
-  "description": "",
-  "main": "salom.js",
-  "scripts": {
-    "start": "nodemon salom.js",
-    "deploy": "wrangler deploy",
-    "dev": "wrangler dev"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "axios": "^1.6.7",
-    "node-fetch": "^3.3.2",
-    "node-telegram-bot-api": "^0.64.0",
-    "nodemon": "^3.1.4",
-    "telegraf": "^4.15.3",
-    "wrangler": "^3.27.0"
-  }
+	"name": "bot",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"start": "nodemon index.js",
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"axios": "^1.6.7",
+		"node-fetch": "^3.3.2",
+		"node-telegram-bot-api": "^0.64.0",
+		"nodemon": "^3.1.4",
+		"telegraf": "^4.15.3",
+		"wrangler": "^3.27.0"
+	}
 }
