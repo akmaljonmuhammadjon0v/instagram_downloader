@@ -1,6 +1,7 @@
 const TelegramBot = require("node-telegram-bot-api");
 const instagramApi = require("./function");
-const bot = new TelegramBot("6917151588:AAFFc1D7w7p4e4GKX0hlyJyz_qbwny_G8es", {
+const TOKEN = "6917151588:AAFFc1D7w7p4e4GKX0hlyJyz_qbwny_G8es";
+const bot = new TelegramBot(TOKEN, {
   polling: true,
 });
 bot.on("message", (mass) => {
@@ -26,3 +27,4 @@ bot.onText(/\/start/, (msg) => {
   // Boshlang'ich xabarni foydalanuvchiga yuborish
   bot.sendMessage(chatId, startMessage);
 });
+// PORT = int(os.environ.get("PORT", 13978));
